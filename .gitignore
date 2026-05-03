@@ -1,0 +1,16 @@
+# Rust build output
+/target/
+
+# Local editor / OS files
+*.rs.bk
+*.swp
+*~
+.DS_Store
+
+# Local environment files
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+/tmp/
